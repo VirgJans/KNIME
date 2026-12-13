@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PMML version="4.2" xmlns="http://www.dmg.org/PMML-4_2">
+  <Header copyright="Virtendo">
+    <Application name="KNIME" version="5.12.1"/>
+  </Header>
+  <DataDictionary numberOfFields="8">
+    <DataField name="Area A" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Perimeter P" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="compactness" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Kernel length" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Kernel width" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Kernel groove" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Asymmetry" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Type" optype="categorical" dataType="string">
+      <Value value="0.0"/>
+      <Value value="0.5"/>
+      <Value value="1.0"/>
+    </DataField>
+  </DataDictionary>
+  <NeuralNetwork functionName="classification" algorithmName="RProp" activationFunction="logistic" normalizationMethod="none" width="0.0" numberOfLayers="4">
+    <MiningSchema>
+      <MiningField name="Area A" invalidValueTreatment="asIs"/>
+      <MiningField name="Perimeter P" invalidValueTreatment="asIs"/>
+      <MiningField name="compactness" invalidValueTreatment="asIs"/>
+      <MiningField name="Kernel length" invalidValueTreatment="asIs"/>
+      <MiningField name="Kernel width" invalidValueTreatment="asIs"/>
+      <MiningField name="Kernel groove" invalidValueTreatment="asIs"/>
+      <MiningField name="Asymmetry" invalidValueTreatment="asIs"/>
+      <MiningField name="Type" invalidValueTreatment="asIs" usageType="target"/>
+    </MiningSchema>
+    <NeuralInputs numberOfInputs="7">
+      <NeuralInput id="0,0">
+        <DerivedField optype="continuous" dataType="double">
+          <FieldRef field="Area A"/>
+        </DerivedField>
+      </NeuralInput>
+      <NeuralInput id="0,1">
+        <DerivedField optype="continuous" dataType="double">
+          <FieldRef field="Perimeter P"/>
+        </DerivedField>
+      </NeuralInput>
+      <NeuralInput id="0,2">
+        <DerivedField optype="continuous" dataType="double">
+          <FieldRef field="compactness"/>
+        </DerivedField>
+      </NeuralInput>
+      <NeuralInput id="0,3">
+        <DerivedField optype="continuous" dataType="double">
+          <FieldRef field="Kernel length"/>
+        </DerivedField>
+      </NeuralInput>
+      <NeuralInput id="0,4">
+        <DerivedField optype="continuous" dataType="double">
+          <FieldRef field="Kernel width"/>
+        </DerivedField>
+      </NeuralInput>
+      <NeuralInput id="0,5">
+        <DerivedField optype="continuous" dataType="double">
+          <FieldRef field="Kernel groove"/>
+        </DerivedField>
+      </NeuralInput>
+      <NeuralInput id="0,6">
+        <DerivedField optype="continuous" dataType="double">
+          <FieldRef field="Asymmetry"/>
+        </DerivedField>
+      </NeuralInput>
+    </NeuralInputs>
+    <NeuralLayer>
+      <Neuron id="1,0" bias="0.24585826682524756">
+        <Con from="0,0" weight="-2.594793610206142"/>
+        <Con from="0,1" weight="-2.671219966080273"/>
+        <Con from="0,2" weight="-1.8177968727237221"/>
+        <Con from="0,3" weight="-3.2513273334304724"/>
+        <Con from="0,4" weight="-1.062497831007248"/>
+        <Con from="0,5" weight="6.225455529786064"/>
+        <Con from="0,6" weight="4.79193059835594"/>
+      </Neuron>
+      <Neuron id="1,1" bias="-0.4898628211564276">
+        <Con from="0,0" weight="-1.660430105722909"/>
+        <Con from="0,1" weight="-1.132821809258033"/>
+        <Con from="0,2" weight="1.243252682161412"/>
+        <Con from="0,3" weight="-0.3855516002078214"/>
+        <Con from="0,4" weight="-0.06888509293901034"/>
+        <Con from="0,5" weight="-0.8303261140595933"/>
+        <Con from="0,6" weight="0.0070221585728729415"/>
+      </Neuron>
+      <Neuron id="1,2" bias="-2.0513115418092407">
+        <Con from="0,0" weight="0.7629636458928937"/>
+        <Con from="0,1" weight="1.3116723116591038"/>
+        <Con from="0,2" weight="-1.1748239466652317"/>
+        <Con from="0,3" weight="1.2222551399607204"/>
+        <Con from="0,4" weight="1.804708094956661"/>
+        <Con from="0,5" weight="0.8315465963750521"/>
+        <Con from="0,6" weight="-0.5393504610042771"/>
+      </Neuron>
+      <Neuron id="1,3" bias="1.388925961541699">
+        <Con from="0,0" weight="-4.063594494527844"/>
+        <Con from="0,1" weight="-0.41405974196728135"/>
+        <Con from="0,2" weight="0.15149805178876674"/>
+        <Con from="0,3" weight="-1.4161326835159926"/>
+        <Con from="0,4" weight="-1.3933751732279338"/>
+        <Con from="0,5" weight="-0.7985095196268465"/>
+        <Con from="0,6" weight="1.2746731431986673"/>
+      </Neuron>
+      <Neuron id="1,4" bias="0.19394231331465572">
+        <Con from="0,0" weight="-1.386960116346311"/>
+        <Con from="0,1" weight="-5.940076876496979"/>
+        <Con from="0,2" weight="-0.5484687744315095"/>
+        <Con from="0,3" weight="-1.132326569548138"/>
+        <Con from="0,4" weight="-0.7558176619695862"/>
+        <Con from="0,5" weight="4.921614193888824"/>
+        <Con from="0,6" weight="2.482229964893372"/>
+      </Neuron>
+      <Neuron id="1,5" bias="-0.9708586036477813">
+        <Con from="0,0" weight="-4.43447387808005E-4"/>
+        <Con from="0,1" weight="1.8298201034178618"/>
+        <Con from="0,2" weight="-2.0079963103448244"/>
+        <Con from="0,3" weight="-0.631419963418436"/>
+        <Con from="0,4" weight="1.274996722615123"/>
+        <Con from="0,5" weight="0.09393483809351517"/>
+        <Con from="0,6" weight="-0.40411570142815434"/>
+      </Neuron>
+      <Neuron id="1,6" bias="1.3624061510608707">
+        <Con from="0,0" weight="-2.306398857589429"/>
+        <Con from="0,1" weight="-0.7550706279906424"/>
+        <Con from="0,2" weight="0.7551443563456184"/>
+        <Con from="0,3" weight="-0.7795576194983629"/>
+        <Con from="0,4" weight="-0.8594518170489314"/>
+        <Con from="0,5" weight="-0.5242448862826741"/>
+        <Con from="0,6" weight="-3.706435349315216"/>
+      </Neuron>
+      <Neuron id="1,7" bias="-1.015142038248895">
+        <Con from="0,0" weight="3.3463920782538747"/>
+        <Con from="0,1" weight="1.6441134333195726"/>
+        <Con from="0,2" weight="-1.840558425615431"/>
+        <Con from="0,3" weight="1.2225995123815354"/>
+        <Con from="0,4" weight="1.1717389120561046"/>
+        <Con from="0,5" weight="-0.044925099352355946"/>
+        <Con from="0,6" weight="-1.7654009531722237"/>
+      </Neuron>
+    </NeuralLayer>
+    <NeuralLayer>
+      <Neuron id="2,0" bias="-0.09971680110870093">
+        <Con from="1,0" weight="1.4502433737070881"/>
+        <Con from="1,1" weight="0.30994466723080905"/>
+        <Con from="1,2" weight="-1.4807875450256942"/>
+        <Con from="1,3" weight="2.1337686835949055"/>
+        <Con from="1,4" weight="-0.2873229255337305"/>
+        <Con from="1,5" weight="-1.523150670249646"/>
+        <Con from="1,6" weight="3.24216355956956"/>
+        <Con from="1,7" weight="-0.6469610739097348"/>
+      </Neuron>
+      <Neuron id="2,1" bias="0.5603848467164597">
+        <Con from="1,0" weight="-0.6960027485306756"/>
+        <Con from="1,1" weight="-2.396470473067638"/>
+        <Con from="1,2" weight="0.9960096306390307"/>
+        <Con from="1,3" weight="-1.8077850875529897"/>
+        <Con from="1,4" weight="-1.787024598820734"/>
+        <Con from="1,5" weight="1.084321281032294"/>
+        <Con from="1,6" weight="-1.905022194739741"/>
+        <Con from="1,7" weight="0.18139038571455454"/>
+      </Neuron>
+      <Neuron id="2,2" bias="-1.0673264521936068">
+        <Con from="1,0" weight="-3.6459510812154328"/>
+        <Con from="1,1" weight="13.028542721935002"/>
+        <Con from="1,2" weight="0.37136823885712406"/>
+        <Con from="1,3" weight="1.3255938491987345"/>
+        <Con from="1,4" weight="1.3929534106120756"/>
+        <Con from="1,5" weight="-2.1294844206460106"/>
+        <Con from="1,6" weight="9.086364053563866"/>
+        <Con from="1,7" weight="0.5219237103504204"/>
+      </Neuron>
+      <Neuron id="2,3" bias="0.6049141896201957">
+        <Con from="1,0" weight="1.6922209883446722"/>
+        <Con from="1,1" weight="-13.850979677473722"/>
+        <Con from="1,2" weight="1.243771204790386"/>
+        <Con from="1,3" weight="-1.9238393938336722"/>
+        <Con from="1,4" weight="-1.232929437230127"/>
+        <Con from="1,5" weight="-0.3645353005804916"/>
+        <Con from="1,6" weight="-5.631706961846658"/>
+        <Con from="1,7" weight="0.22131031479057828"/>
+      </Neuron>
+      <Neuron id="2,4" bias="-0.29419259084365235">
+        <Con from="1,0" weight="0.1115226168254025"/>
+        <Con from="1,1" weight="5.315276850850245"/>
+        <Con from="1,2" weight="-0.06823464221268218"/>
+        <Con from="1,3" weight="-1.1197323344171901"/>
+        <Con from="1,4" weight="-6.378141077880472"/>
+        <Con from="1,5" weight="1.421577327829743"/>
+        <Con from="1,6" weight="6.026035701413891"/>
+        <Con from="1,7" weight="0.247692216561845"/>
+      </Neuron>
+      <Neuron id="2,5" bias="-0.08882305890605306">
+        <Con from="1,0" weight="-1.407712443602249"/>
+        <Con from="1,1" weight="1.3440653139394165"/>
+        <Con from="1,2" weight="1.6236386610425377"/>
+        <Con from="1,3" weight="-0.8369995785507316"/>
+        <Con from="1,4" weight="-2.0369546819516122"/>
+        <Con from="1,5" weight="0.6463184731783619"/>
+        <Con from="1,6" weight="-0.9289920079883396"/>
+        <Con from="1,7" weight="1.7177478976211027"/>
+      </Neuron>
+      <Neuron id="2,6" bias="0.14141596440231266">
+        <Con from="1,0" weight="-11.838811382616854"/>
+        <Con from="1,1" weight="2.288836786407371"/>
+        <Con from="1,2" weight="-0.48760134941798433"/>
+        <Con from="1,3" weight="2.731244504437687"/>
+        <Con from="1,4" weight="1.7461037018403673"/>
+        <Con from="1,5" weight="-0.18784579875547355"/>
+        <Con from="1,6" weight="26.259120170568387"/>
+        <Con from="1,7" weight="-1.6212642566505755"/>
+      </Neuron>
+      <Neuron id="2,7" bias="0.4854823722735549">
+        <Con from="1,0" weight="1.9311441866397467"/>
+        <Con from="1,1" weight="1.5641386381490838"/>
+        <Con from="1,2" weight="-1.5070168070270635"/>
+        <Con from="1,3" weight="1.8513658598444729"/>
+        <Con from="1,4" weight="0.34728605391193734"/>
+        <Con from="1,5" weight="-0.6071695800683158"/>
+        <Con from="1,6" weight="0.5223678884364163"/>
+        <Con from="1,7" weight="-1.4103221783094035"/>
+      </Neuron>
+    </NeuralLayer>
+    <NeuralLayer>
+      <Neuron id="3,0" bias="0.746103726665294">
+        <Con from="2,0" weight="-2.1861868665051767"/>
+        <Con from="2,1" weight="0.6569378614835822"/>
+        <Con from="2,2" weight="-0.7528210333343536"/>
+        <Con from="2,3" weight="0.7370668504343825"/>
+        <Con from="2,4" weight="-0.3171819316920945"/>
+        <Con from="2,5" weight="0.575070147911811"/>
+        <Con from="2,6" weight="-0.027506777362253588"/>
+        <Con from="2,7" weight="-2.339761458324092"/>
+      </Neuron>
+      <Neuron id="3,1" bias="0.7689049526959189">
+        <Con from="2,0" weight="1.0987130388051005"/>
+        <Con from="2,1" weight="-2.629924921074515"/>
+        <Con from="2,2" weight="-0.5655282762514808"/>
+        <Con from="2,3" weight="-1.501218069878448"/>
+        <Con from="2,4" weight="-5.415376751122891"/>
+        <Con from="2,5" weight="-6.106152112300776"/>
+        <Con from="2,6" weight="-0.9591482892394114"/>
+        <Con from="2,7" weight="1.820736889472988"/>
+      </Neuron>
+      <Neuron id="3,2" bias="-0.8010168893998518">
+        <Con from="2,0" weight="1.4398404678355237"/>
+        <Con from="2,1" weight="-1.9635217538110044"/>
+        <Con from="2,2" weight="0.8120200415047907"/>
+        <Con from="2,3" weight="-0.3573233110621245"/>
+        <Con from="2,4" weight="-0.28952410170315507"/>
+        <Con from="2,5" weight="-3.76807815575744"/>
+        <Con from="2,6" weight="-0.3960926078209955"/>
+        <Con from="2,7" weight="0.6145333293217835"/>
+      </Neuron>
+      <Neuron id="3,3" bias="0.20256011957993664">
+        <Con from="2,0" weight="3.285757665151042"/>
+        <Con from="2,1" weight="-6.188231659126005"/>
+        <Con from="2,2" weight="-1.4827732710672068"/>
+        <Con from="2,3" weight="-281.7368748095572"/>
+        <Con from="2,4" weight="-1.2822533076558253"/>
+        <Con from="2,5" weight="-3.059674851282425"/>
+        <Con from="2,6" weight="-1.5221396724021297"/>
+        <Con from="2,7" weight="2.9363644347795823"/>
+      </Neuron>
+      <Neuron id="3,4" bias="-0.34156595912421694">
+        <Con from="2,0" weight="4.086490258100373"/>
+        <Con from="2,1" weight="-0.6330654180465964"/>
+        <Con from="2,2" weight="0.7195191266941112"/>
+        <Con from="2,3" weight="-1.2449583658992303"/>
+        <Con from="2,4" weight="0.020841403583029095"/>
+        <Con from="2,5" weight="-0.8314694321144902"/>
+        <Con from="2,6" weight="3.57188803322005"/>
+        <Con from="2,7" weight="0.6289256028591491"/>
+      </Neuron>
+      <Neuron id="3,5" bias="0.027704257236544304">
+        <Con from="2,0" weight="1.763014633688094"/>
+        <Con from="2,1" weight="-4.031120611530662"/>
+        <Con from="2,2" weight="-1.4360756224011597"/>
+        <Con from="2,3" weight="3.1046826025185656"/>
+        <Con from="2,4" weight="-5.8343104268008075"/>
+        <Con from="2,5" weight="-5.283622769358533"/>
+        <Con from="2,6" weight="0.4418923783230522"/>
+        <Con from="2,7" weight="1.3076034520431288"/>
+      </Neuron>
+      <Neuron id="3,6" bias="-0.7035130339400827">
+        <Con from="2,0" weight="-0.44287683538690276"/>
+        <Con from="2,1" weight="-0.25386665057659774"/>
+        <Con from="2,2" weight="-1.7645167109342668"/>
+        <Con from="2,3" weight="8.58148374299141"/>
+        <Con from="2,4" weight="-1.9067207921872056"/>
+        <Con from="2,5" weight="-0.6702579260527042"/>
+        <Con from="2,6" weight="-0.7758848405013405"/>
+        <Con from="2,7" weight="-1.0959923440723676"/>
+      </Neuron>
+      <Neuron id="3,7" bias="-0.9266488310989281">
+        <Con from="2,0" weight="-0.2553999120540616"/>
+        <Con from="2,1" weight="2.667606220784833"/>
+        <Con from="2,2" weight="-1.2863560031420476"/>
+        <Con from="2,3" weight="1.4556226434351685"/>
+        <Con from="2,4" weight="0.1236629970834169"/>
+        <Con from="2,5" weight="1.247733297927645"/>
+        <Con from="2,6" weight="-0.3405092023195795"/>
+        <Con from="2,7" weight="-0.9020384930568296"/>
+      </Neuron>
+    </NeuralLayer>
+    <NeuralLayer>
+      <Neuron id="4,0" bias="1.822036965040643">
+        <Con from="3,0" weight="-1.2248811375035062"/>
+        <Con from="3,1" weight="-8.68214988969486"/>
+        <Con from="3,2" weight="-0.940083938438526"/>
+        <Con from="3,3" weight="-3.9520116122110465"/>
+        <Con from="3,4" weight="1.8003889521600065"/>
+        <Con from="3,5" weight="-1.1030667549409008"/>
+        <Con from="3,6" weight="-15.907018976802092"/>
+        <Con from="3,7" weight="-0.34888001960278203"/>
+      </Neuron>
+      <Neuron id="4,1" bias="0.15014666648472946">
+        <Con from="3,0" weight="0.6586366612813659"/>
+        <Con from="3,1" weight="-100.52100105405974"/>
+        <Con from="3,2" weight="-8.101897101025259"/>
+        <Con from="3,3" weight="-13.993610285393824"/>
+        <Con from="3,4" weight="-5.586843053213739"/>
+        <Con from="3,5" weight="4.468700248131075"/>
+        <Con from="3,6" weight="21.84265744597066"/>
+        <Con from="3,7" weight="0.7440219216188164"/>
+      </Neuron>
+      <Neuron id="4,2" bias="-1.1090134480453873">
+        <Con from="3,0" weight="-41.641546039576355"/>
+        <Con from="3,1" weight="9.64237659487358"/>
+        <Con from="3,2" weight="0.41850586264732814"/>
+        <Con from="3,3" weight="0.8408358692519031"/>
+        <Con from="3,4" weight="0.4014689365714464"/>
+        <Con from="3,5" weight="0.8682637189411273"/>
+        <Con from="3,6" weight="14.909569175928523"/>
+        <Con from="3,7" weight="-11.031932436860064"/>
+      </Neuron>
+    </NeuralLayer>
+    <NeuralOutputs numberOfOutputs="3">
+      <NeuralOutput outputNeuron="4,0">
+        <DerivedField optype="categorical" dataType="string">
+          <NormDiscrete field="Type" value="0.0"/>
+        </DerivedField>
+      </NeuralOutput>
+      <NeuralOutput outputNeuron="4,1">
+        <DerivedField optype="categorical" dataType="string">
+          <NormDiscrete field="Type" value="0.5"/>
+        </DerivedField>
+      </NeuralOutput>
+      <NeuralOutput outputNeuron="4,2">
+        <DerivedField optype="categorical" dataType="string">
+          <NormDiscrete field="Type" value="1.0"/>
+        </DerivedField>
+      </NeuralOutput>
+    </NeuralOutputs>
+  </NeuralNetwork>
+</PMML>

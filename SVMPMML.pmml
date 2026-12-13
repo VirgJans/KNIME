@@ -1,0 +1,1887 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PMML version="4.2" xmlns="http://www.dmg.org/PMML-4_2">
+  <Header copyright="Virtendo">
+    <Application name="KNIME" version="5.12.1"/>
+  </Header>
+  <DataDictionary numberOfFields="8">
+    <DataField name="Area A" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Perimeter P" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="compactness" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Kernel length" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Kernel width" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Kernel groove" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Asymmetry" optype="continuous" dataType="double">
+      <Interval closure="closedClosed" leftMargin="0.0" rightMargin="1.0"/>
+    </DataField>
+    <DataField name="Type" optype="categorical" dataType="string">
+      <Value value="0.0"/>
+      <Value value="0.5"/>
+      <Value value="1.0"/>
+    </DataField>
+  </DataDictionary>
+  <SupportVectorMachineModel modelName="SVM" functionName="classification" algorithmName="Sequential Minimal Optimization (SMO)" svmRepresentation="SupportVectors">
+    <MiningSchema>
+      <MiningField name="Area A" invalidValueTreatment="asIs"/>
+      <MiningField name="Perimeter P" invalidValueTreatment="asIs"/>
+      <MiningField name="compactness" invalidValueTreatment="asIs"/>
+      <MiningField name="Kernel length" invalidValueTreatment="asIs"/>
+      <MiningField name="Kernel width" invalidValueTreatment="asIs"/>
+      <MiningField name="Kernel groove" invalidValueTreatment="asIs"/>
+      <MiningField name="Asymmetry" invalidValueTreatment="asIs"/>
+      <MiningField name="Type" invalidValueTreatment="asIs" usageType="target"/>
+    </MiningSchema>
+    <Targets>
+      <Target field="Type" optype="categorical">
+        <TargetValue value="0.0"/>
+        <TargetValue value="0.5"/>
+        <TargetValue value="1.0"/>
+      </Target>
+    </Targets>
+    <RadialBasisKernelType gamma="49.99999999999999"/>
+    <VectorDictionary numberOfVectors="152">
+      <VectorFields numberOfFields="7">
+        <FieldRef field="Area A"/>
+        <FieldRef field="Perimeter P"/>
+        <FieldRef field="compactness"/>
+        <FieldRef field="Kernel length"/>
+        <FieldRef field="Kernel width"/>
+        <FieldRef field="Kernel groove"/>
+        <FieldRef field="Asymmetry"/>
+      </VectorFields>
+      <VectorInstance id="0.0_Row3">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.30689329556185085 0.3161157024793386 0.7931034482758612 0.2393018018018016 0.533856022808268 0.14081733136385965 0.19424254638598865</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row4">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5240793201133147 0.5330578512396693 0.8647912885662432 0.4273648648648649 0.6642908054169634 0.3229935992122104 0.07670103628964102</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row5">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.35788479697828146 0.37190082644628086 0.7894736842105257 0.274211711711712 0.48610121168923714 0.21516494337764636 0.22063737663992516</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row8">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5703493862134088 0.6301652892561984 0.6043557168784028 0.6497747747747749 0.5951532430506059 0.6686361398325946 0.1657673354223823</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row9">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5524079320113318 0.5867768595041318 0.7250453720508165 0.5546171171171173 0.6236635780470421 0.4992614475627768 0.15653564602322229</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row10">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.440982058545798 0.5041322314049586 0.5580762250453724 0.4588963963963968 0.43620812544547394 0.3914327917282123 0.49121689269136265</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row12">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.31161473087818714 0.3326446280991733 0.7250453720508165 0.30405405405405395 0.405559515324305 0.10782865583456402 0.4187936392359803</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row14">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.2974504249291785 0.33884297520661155 0.6016333938293998 0.32826576576576594 0.34497505345687807 0.15066469719350062 0.2817485599864775</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row15">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.3777148253068934 0.38636363636363624 0.8275862068965516 0.2545045045045047 0.5010691375623664 0.12900049236829103 0.4446683743124992</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row17">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.481586402266289 0.4834710743801649 0.8865698729582583 0.35360360360360366 0.6300784034212399 0.2594780896110289 0.10842684211210653</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row18">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.38810198300283294 0.37190082644628086 0.9727767695099807 0.17229729729729737 0.5958660014255168 0.0640078778926636 0.13027083956364016</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row19">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.2011331444759208 0.23966942148760317 0.5490018148820326 0.1841216216216215 0.29864575908766944 0.19448547513540104 0.43387639938108685</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row20">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.33711048158640233 0.41115702479338845 0.45644283121597073 0.4273648648648649 0.3556664290805418 0.3234859675036925 0.29995189119608895</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row22">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.4995278564683665 0.5144628099173554 0.8230490018148817 0.4048423423423424 0.6250890947968639 0.2816346627277202 0.0</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row23">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.14069877242681783 0.16942148760330555 0.5290381125226853 0.11261261261261257 0.21810406272273686 0.2176267848350566 0.08450246395090304</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row24">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.4173748819641172 0.4855371900826442 0.5226860254083485 0.5011261261261262 0.4383464005702067 0.23732151649433764 0.13339141062814497</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row25">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5288007554296508 0.5681818181818179 0.6969147005444647 0.525900900900901 0.5637918745545261 0.3879862136878387 0.0179302812414672</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row26">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.22946175637393762 0.2789256198347103 0.5081669691470045 0.2792792792792791 0.2822523164647184 0.15066469719350062 0.3390890532967534</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row27">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.20302171860245521 0.2603305785123964 0.4382940108892921 0.2792792792792791 0.23235923022095517 0.17232890201870976 0.22609837600280852</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row29">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.27006610009442866 0.3326446280991733 0.4745916515426494 0.34740990990990994 0.31004989308624364 0.2845888724766126 0.35963281280474335</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row30">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.24268177525967904 0.2913223140495864 0.5272232304900175 0.3125 0.24590163934426257 0.26440177252584895 0.011702141491893012</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row32">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.3305004721435316 0.4132231404958677 0.4065335753176038 0.4605855855855854 0.3962936564504631 0.38404726735598205 0.410212068808592</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row33">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.3163361661945232 0.3636363636363633 0.5871143375680576 0.38626126126126126 0.3706343549536706 0.2427375677006398 0.17668933414814914</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row34">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.4211520302171863 0.4690082644628095 0.633393829401089 0.4577702702702702 0.4975053456878118 0.4140817331363862 0.17733945311992094</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row35">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5221907459867803 0.5351239669421486 0.8339382940108884 0.4560810810810807 0.6094084105488238 0.4549483013293938 0.1956728081238867</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row36">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.529745042492918 0.5909090909090908 0.592558983666061 0.5219594594594592 0.594440484675695 0.49630723781388486 0.26757596640185155</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row37">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.6128423040604343 0.6136363636363638 0.9056261343012704 0.5253378378378377 0.7505345687811829 0.4751354012801574 0.2848691310509823</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row40">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.2785646836638338 0.2975206611570247 0.7168784029038111 0.2528153153153152 0.3749109052031361 0.32447070408665635 0.236890350934221</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row41">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.27478753541076495 0.2975206611570247 0.6996370235934659 0.2545045045045047 0.3763364219529579 0.3234859675036925 0.19294230844244498</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row42">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.24268177525967904 0.23553719008264462 0.8421052631578938 0.13457207207207222 0.40698503207412684 0.1299852289512553 0.22050735284557071</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row43">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.4636449480642115 0.5061983471074378 0.6705989110707797 0.5506756756756754 0.5459729151817532 0.49679960610536655 0.5130608901428964</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row45">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.303116147308782 0.33677685950413183 0.6470054446460969 0.26858108108108114 0.37419814682822516 0.2176267848350566 0.10335591413228624</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row46">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.4504249291784703 0.4855371900826442 0.7078039927404713 0.45157657657657646 0.5438346400570204 0.30182176267848293 0.07826132182189342</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row47">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.4154863078375828 0.44421487603305776 0.7277676950998178 0.37781531531531565 0.5324305060584462 0.3229935992122104 0.2851291786396911</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row51">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.49008498583569415 0.5165289256198347 0.764065335753175 0.4363738738738743 0.573057733428368 0.3037912358444115 0.6277418767634478</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row52">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.368271954674221 0.45454545454545414 0.41470054446460924 0.4594594594594592 0.34426229508196715 0.4318069916297387 0.43569673250204793</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row53">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.3531633616619454 0.38636363636363624 0.6805807622504538 0.3406531531531529 0.405559515324305 0.3471196454948302 0.33323798255080683</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row54">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.37110481586402266 0.45247933884297487 0.43194192377495444 0.474099099099099 0.34426229508196715 0.4766125061546034 0.09308403437829126</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row55">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.41926345609065163 0.4876033057851239 0.523593466424682 0.45213963963963977 0.4148253741981469 0.45297882816346613 0.15185478942646508</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row56">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.3654390934844194 0.4008264462809916 0.6687840290381128 0.2753378378378377 0.5324305060584462 0.25849335302806464 0.2648454667204099</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row59">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.14353163361661947 0.21900826446280997 0.2822141560798537 0.14639639639639634 0.28652886671418387 0.0 0.09581453405973296</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row60">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.07837582625118045 0.0929752066115701 0.5462794918330305 0.06137387387387383 0.15680684248039944 0.04332840965041829 0.25158303969626444</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row61">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.06043437204910296 0.045454545454545414 0.6887477313974593 0.0016891891891894772 0.17747683535281555 0.09059576563269323 0.19554278432953232</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row63">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.24834749763928254 0.2954545454545454 0.5435571687840284 0.2792792792792791 0.3136136849607982 0.28015755785327423 0.44102770807057695</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row64">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.20679886685552407 0.23966942148760317 0.576225045372051 0.20439189189189166 0.2822523164647184 0.12949286065977317 0.053426777100209336</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row65">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.21624173748819664 0.2252066115702478 0.7241379310344822 0.1351351351351351 0.34853884533143265 0.04332840965041829 0.20633475926094474</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row66">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.3541076487252126 0.4049586776859502 0.5852994555353899 0.411599099099099 0.39914468995010677 0.31068439192516006 0.07124003692675761</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row67">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.3229461756373939 0.3884297520661155 0.49364791288566234 0.39977477477477485 0.3763364219529579 0.30182176267848293 0.18878154702310523</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row68">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.35694050991501425 0.40909090909090917 0.5852994555353899 0.37725225225225234 0.37277263007840333 0.3845396356474642 0.09087362987426699</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row69">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.202077431539188 0.27685950413223104 0.3421052631578938 0.2888513513513513 0.1796151104775483 0.2698178237321516 0.35989286039345203</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row70">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.6647780925401323 0.7376033057851239 0.5372050816696907 0.7274774774774775 0.6635780470420525 0.7587395371738057 0.43049578072787326</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row71">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5901794145420209 0.6735537190082641 0.4918330308529937 0.6188063063063063 0.6086956521739129 0.6686361398325946 0.508380033546139</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row72">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.6298394711992448 0.6859504132231402 0.618874773139745 0.607545045045045 0.6870990734141127 0.6262924667651402 0.49069679751394507</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row73">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.8045325779036827 0.7954545454545454 0.9074410163339373 0.706644144144144 0.9265858873841768 0.7680945347119641 0.282268655163895</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row74">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5882908404154865 0.6404958677685948 0.6397459165154267 0.6295045045045047 0.6101211689237351 0.6509108813392417 0.4211340675343587</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row75">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5835694050991502 0.6632231404958673 0.5054446460980033 0.5788288288288288 0.5759087669280116 0.6282619399310683 0.5402358631629589</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row76">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.635505193578848 0.7231404958677685 0.4700544464609795 0.6559684684684686 0.5509622238061296 0.6907927129492859 0.3977297845505728</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row78">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7884796978281401 0.8429752066115697 0.6070780399274041 0.8704954954954958 0.719173200285103 0.9074347612013787 0.5589592895499877</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row79">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.6166194523135036 0.6487603305785123 0.7359346642468232 0.5354729729729728 0.667141838916607 0.6041358936484489 0.2721267992042544</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row80">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5609065155807367 0.6053719008264462 0.673321234119781 0.5495495495495497 0.5965787598004277 0.6701132447070406 0.6198104253078315</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row81">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7677053824362607 0.78099173553719 0.8130671506352094 0.623310810810811 0.8745545260156808 0.6696208764155585 0.5927654760821232</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row82">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.9074598677998111 0.9256198347107438 0.7377495462794919 0.7804054054054057 0.8795438346400568 0.8212703101920238 0.5731318831346137</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row83">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.8479697828139756 0.8946280991735533 0.633393829401089 0.8361486486486487 0.8139700641482535 0.8636139832594778 0.09191382022910193</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row85">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7252124645892353 0.7603305785123964 0.7159709618874768 0.7173423423423424 0.727726300784034 0.8261939931068438 0.21816692454719216</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row86">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7828139754485364 0.7954545454545454 0.8058076225045365 0.6672297297297294 0.8082679971489661 0.7828655834564251 0.11492803182982488</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row87">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7922568460812089 0.8780991735537187 0.46188747731397406 0.9290540540540544 0.7412687099073414 0.9743968488429346 0.380436619901442</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row88">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>1.0 0.9917355371900825 0.823956442831216 0.942567567567568 1.0 0.8429345150172325 0.6520563263077145</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row89">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.971671388101983 0.9586776859504131 0.862068965517242 0.873310810810811 0.9992872416250889 0.887247661250615 0.5527181474209781</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row90">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.898016997167139 0.9462809917355366 0.6034482758620685 0.9470720720720722 0.8232359230220954 0.9502708025603148 0.15471531290226115</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row92">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7762039660056657 0.8016528925619832 0.7486388384754985 0.7730855855855858 0.757662152530292 0.7552929591334316 0.32140581726455947</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row93">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7554296506137868 0.7520661157024793 0.8938294010889276 0.6407657657657659 0.8766928011404131 0.6686361398325946 0.6807915848600296</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row96">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.8234183191690274 0.8636363636363633 0.6660617059891099 0.8119369369369371 0.8410548823948683 0.846381093057607 0.3526115279096075</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row97">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7922568460812089 0.8595041322314048 0.549909255898366 0.8727477477477477 0.6571632216678547 0.9522402757262434 0.17928981003523647</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row98">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7157695939565631 0.7954545454545454 0.5045372050816699 0.7725225225225225 0.6286528866714185 0.8636139832594778 0.2714766802324826</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row100">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5495750708215299 0.5867768595041318 0.7123411978221412 0.4611486486486487 0.63791874554526 0.5411127523387496 0.44882913573183897</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row101">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.6987724268177526 0.7128099173553717 0.8266787658802173 0.5579954954954953 0.7583749109052029 0.6489414081733131 0.16940800166430459</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row103">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.8111425873465534 0.8719008264462804 0.5771324863883844 0.8277027027027026 0.7491090520313615 0.8419497784342687 0.3370086725870835</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row105">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7780925401322001 0.8016528925619832 0.7586206896551726 0.6407657657657659 0.8239486813970063 0.6696208764155585 0.23246954192617253</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row106">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.779981114258735 0.7768595041322315 0.8847549909255896 0.7055180180180183 0.8382038488952246 0.8276710979812898 0.2701764422889389</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row108">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.8829084041548634 0.9318181818181821 0.6088929219600718 1.0 0.8075552387740557 1.0 0.32335617417987494</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row109">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7516525023607179 0.7871900826446279 0.7114337568058069 0.7060810810810807 0.7441197434069851 0.6770064007877892 0.12650014952736355</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row110">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7422096317280453 0.7665289256198347 0.7622504537205081 0.6801801801801801 0.8118317890235212 0.6277695716395861 0.19112197532148384</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row111">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.8300283286118981 0.8904958677685948 0.576225045372051 0.7905405405405403 0.8275124732715609 0.7119645494830129 0.3787463105748352</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row115">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7998111425873466 0.8347107438016526 0.7014519056261328 0.854166666666667 0.7761938702779758 0.8094534711964552 0.19281228464809064</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row117">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.8083097261567516 0.8347107438016526 0.7341197822141563 0.7578828828828832 0.8446186742694224 0.8202855736090591 0.30151217672834135</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row119">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.8914069877242685 0.9276859504132227 0.6624319419237743 0.897522522522523 0.8745545260156808 0.8867552929591334 0.2987816770468996</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row120">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.91123701605288 0.9297520661157024 0.7404718693284931 0.7972972972972974 0.9493941553813257 0.8217626784835055 0.6677892054245929</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row121">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7129367327667613 0.7665289256198347 0.6270417422867505 0.6531531531531534 0.6650035637918748 0.7346134908911863 0.37107490670792764</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row122">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5269121813031163 0.6136363636363638 0.4600725952813063 0.4859234234234231 0.5395580898075554 0.5829640571147219 0.45780077754229026</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row124">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.5099150141643061 0.5123966942148761 0.8920145190562607 0.2612612612612617 0.6785459729151817 0.3077301821762677 0.33427817290564177</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row125">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7705382436260624 0.7789256198347103 0.8330308529945558 0.6824324324324325 0.8831076265146114 0.7252584933530279 0.44505844569556235</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row128">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.9036827195467423 0.9545454545454546 0.5934664246823953 0.9087837837837838 0.8146828225231648 0.8202855736090591 0.1488642421563146</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row129">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.6572237960339946 0.6714876033057848 0.8257713248638829 0.5022522522522523 0.7555238774055593 0.5622845888724761 0.5982264754450065</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row130">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.7280453257790369 0.71900826446281 0.9319419237749553 0.6081081081081083 0.8018531717747683 0.7104874446085669 0.26939629952281274</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row132">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.45231350330500497 0.5144628099173554 0.5671506352087112 0.5546171171171173 0.4547398431931573 0.6282619399310683 0.48068496534865884</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row134">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.469310670443815 0.5123966942148761 0.673321234119781 0.4938063063063063 0.5545260156806842 0.6538650910881341 0.5469971004693861</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row135">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.45231350330500497 0.46487603305785097 0.8248638838475504 0.32545045045045073 0.5951532430506059 0.45297882816346613 0.36860445461519464</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row136">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.6392823418319169 0.6921487603305785 0.6388384754990915 0.7015765765765765 0.6728439059158944 0.7149187592319053 0.35898269383297143</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row137">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.47025495750708224 0.5661157024793386 0.40471869328493604 0.5748873873873874 0.42836778332145387 0.6696208764155585 0.24378161203500243</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.5_Row138">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.4730878186968839 0.5578512396694211 0.4528130671506343 0.5253378378378377 0.4675694939415538 0.6070901033973408 0.25483363455512364</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row140">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.2341831916902739 0.31198347107438007 0.3620689655172411 0.32263513513513553 0.2594440484675695 0.43131462333825654 0.5901650001950358</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row141">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.2577903682719547 0.3161157024793386 0.4827586206896539 0.36148648648648685 0.31575196008553097 0.45347119645494827 0.8152361882224449</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row142">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.2596789423984893 0.3181818181818179 0.48911070780399246 0.275900900900901 0.3164647184604419 0.3879862136878387 0.6800114420939033</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row143">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.15391879131255926 0.18801652892561949 0.5181488203266778 0.18299549549549576 0.24019957234497524 0.3456425406203838 0.6116189262635064</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row144">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.11614730878186985 0.20454545454545459 0.17513611615244962 0.2336711711711712 0.10477548111190327 0.32447070408665635 0.4818551794978481</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row145">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.05854579792256853 0.14876033057851235 0.07803992740471788 0.2139639639639639 0.040627227369921526 0.3722304283604134 0.7026355823115631</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row146">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.07932011331444766 0.14876033057851235 0.23049001814881986 0.15596846846846857 0.0634354953670706 0.30182176267848293 0.1893016422005227</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row147">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.17941454202077445 0.2169421487603307 0.523593466424682 0.2072072072072073 0.24019957234497524 0.23781388478581933 0.4753539897801298</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row149">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.018885741265344702 0.10743801652892548 0.023593466424681964 0.23536036036036068 0.012829650748396482 0.3323485967503692 0.6107087597030257</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row150">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.11709159584513706 0.16942148760330555 0.3765880217785842 0.20495495495495497 0.1496792587312903 0.3879862136878387 0.5759924066104098</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row152">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.1576959395656281 0.245867768595041 0.2286751361161521 0.2865990990990994 0.14468995010691388 0.4140817331363862 0.5189119608888428</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row153">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.05571293673276689 0.13016528925619797 0.16787658802177763 0.18074324324324298 0.04490377761938724 0.23732151649433764 0.3337580777282243</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row154">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.07271010387157695 0.1322314049586777 0.2731397459165148 0.15540540540540526 0.08909479686386312 0.3663220088626291 0.426855114485951</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row156">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.07082152974504252 0.09504132231404938 0.4673321234119783 0.08671171171171155 0.15609408410548853 0.23830625307730147 0.3357084346435398</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row158">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.10953729933899914 0.22933884297520635 9.074410163334434E-4 0.30686936936936915 0.03421240199572351 0.3894633185622842 0.469762966622892</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row159">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.08498583569405116 0.16735537190082628 0.1651542649727764 0.2280405405405408 0.04632929436920885 0.3894633185622842 0.6010869989208026</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row160">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.1841359773371105 0.2603305785123964 0.3121597096188742 0.3108108108108105 0.17747683535281555 0.4785819793205315 0.30125212913963256</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row162">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.1378659112370162 0.20661157024793386 0.30399274047186875 0.2072072072072073 0.1546685673556667 0.2594780896110289 0.549077481179056</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row163">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.18508026440037795 0.23966942148760317 0.4328493647912879 0.2443693693693696 0.24091233071988616 0.3234859675036925 0.47509394219142104</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row164">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.05193578847969804 0.07851239669421428 0.4328493647912879 0.06306306306306331 0.11689237348538861 0.2609551944854749 0.7311107932751695</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row165">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.14258734655335226 0.1528925619834709 0.6460980036297634 0.11599099099099108 0.22166785459729144 0.26440177252584895 0.18670116631343536</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row167">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.14730878186968854 0.21487603305785097 0.32849364791288593 0.2916666666666665 0.14754098360655754 0.4032496307237814 0.37354535880066053</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row169">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.06137865911237017 0.12190082644628086 0.25226860254083405 0.10754504504504503 0.06058446186742694 0.28015755785327423 0.3583325748611996</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row171">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.09065155807365444 0.14256198347107407 0.3393829401088926 0.15090090090090058 0.15324305060584487 0.21516494337764636 0.7736285740290475</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row172">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.06421152030217181 0.11570247933884303 0.30671506352087086 0.10641891891891886 0.09479686386315045 0.2368291482028555 0.46079132481244073</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row175">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.019830028328612137 0.03305785123966931 0.46188747731397406 0.0461711711711712 0.13613684960798333 0.267848350566223 0.5211223653928669</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row176">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.0632672332389046 0.12396694214876014 0.2486388384754985 0.16159909909909898 0.057020669992872586 0.2821270310192019 0.5941957378200212</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row177">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.014164305949008638 0.06611570247933862 0.22504537205081565 0.13851351351351315 0.008553100498930988 0.21861152141802043 0.511890675993707</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row178">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.08404154863078395 0.1322314049586777 0.35571687840290345 0.15822072072072046 0.09123307198859609 0.23781388478581933 0.6645386105657337</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row179">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.15297450424929204 0.21900826446280997 0.3375680580762248 0.2578828828828832 0.18745545260156793 0.32447070408665635 0.11648831736207728</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row185">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.09159584513692165 0.1859504132231402 0.10617059891106972 0.2612612612612617 0.037776193870278085 0.3264401772525849 0.4286754476069122</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row186">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.11520302171860264 0.21487603305785097 0.10617059891106972 0.2894144144144146 0.06129722024233808 0.41014278680452954 0.5373753396871628</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row187">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.03021718602455148 0.080578512396694 0.2640653357531759 0.10641891891891886 0.03207412687099076 0.21516494337764636 0.4438882315463731</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row188">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.06043437204910296 0.08471074380165255 0.4655172413793105 0.10698198198198217 0.13613684960798333 0.21565731166912805 0.8788178236617302</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row189">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.0 0.0 0.5145190562613431 0.0 0.1119030648610122 0.13540128015755748 0.5473871718524491</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row192">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.12086874409820592 0.12603305785123942 0.6479128856624312 0.1311936936936937 0.23022095509622242 0.30182176267848293 0.3682143832321315</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row195">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.20868744098205871 0.21900826446280997 0.706896551724137 0.14695945945945965 0.35352815395580905 0.19448547513540104 0.5341247448283037</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row196">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.20774315391879128 0.23140495867768562 0.6397459165154267 0.18299549549549576 0.30220955096222357 0.21614967996061019 0.6134392593844674</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row197">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.26251180358829096 0.28305785123966887 0.6969147005444647 0.2370495495495497 0.3549536707056309 0.2816346627277202 0.5077299145743672</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row198">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.19169027384324844 0.2603305785123964 0.36297640653357455 0.28772522522522515 0.2002851033499644 0.35056622353520384 0.33037745907501076</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row199">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.20491029272898964 0.20041322314049603 0.8012704174228666 0.09797297297297325 0.37419814682822516 0.15312653865091086 0.26822608537362336</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row201">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.1964117091595845 0.18801652892561949 0.8130671506352094 0.04786036036036023 0.35994297933000685 0.1112752338749381 0.19957352195451766</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row202">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.05571293673276689 0.06404958677685935 0.5435571687840284 0.06193693693693714 0.12829650748396326 0.15214180206794659 0.4272451858690141</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row203">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.19924457034938614 0.20661157024793386 0.7196007259528123 0.15990990990990994 0.32858161083392745 0.2368291482028555 1.0</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row204">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.16808309726156745 0.21900826446280997 0.4410163339382933 0.17173423423423406 0.23521026372059883 0.23732151649433764 0.4100820450142377</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row205">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.1510859301227574 0.16322314049586728 0.6370235934664237 0.13400900900900892 0.2501781895937276 0.1728212703101919 0.37263519224018</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row207">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.2464589235127479 0.2582644628099171 0.7277676950998178 0.18975225225225234 0.4290805416963652 0.26440177252584895 0.9816666449960343</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row209">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.16147308781869696 0.19214876033057848 0.5471869328493639 0.1936936936936937 0.24518888096935165 0.267848350566223 0.63346292371504</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row191">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.06421152030217181 0.0929752066115701 0.43738656987295776 0.10810810810810834 0.12401995723449755 0.23732151649433764 0.41866361544162584</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row194">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.14353163361661947 0.17768595041322266 0.5063520871143368 0.18975225225225234 0.24590163934426257 0.2427375677006398 0.4377771132117178</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="1.0_Row200">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.16902738432483488 0.2128099173553717 0.47912885662431925 0.18018018018018056 0.25588025659301494 0.2589857213195468 0.6120089976465695</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+      <VectorInstance id="0.0_Row58">
+        <REAL-SparseArray n="7">
+          <Indices>1 2 3 4 5 6 7</Indices>
+          <REAL-Entries>0.45231350330500497 0.4876033057851239 0.7041742286751358 0.42961711711711725 0.5623663578047042 0.34613490891186594 0.1604363598538533</REAL-Entries>
+        </REAL-SparseArray>
+      </VectorInstance>
+    </VectorDictionary>
+    <SupportVectorMachine targetCategory="0.0">
+      <SupportVectors numberOfAttributes="7" numberOfSupportVectors="148">
+        <SupportVector vectorId="0.0_Row3"/>
+        <SupportVector vectorId="0.0_Row4"/>
+        <SupportVector vectorId="0.0_Row5"/>
+        <SupportVector vectorId="0.0_Row8"/>
+        <SupportVector vectorId="0.0_Row9"/>
+        <SupportVector vectorId="0.0_Row10"/>
+        <SupportVector vectorId="0.0_Row12"/>
+        <SupportVector vectorId="0.0_Row14"/>
+        <SupportVector vectorId="0.0_Row15"/>
+        <SupportVector vectorId="0.0_Row17"/>
+        <SupportVector vectorId="0.0_Row18"/>
+        <SupportVector vectorId="0.0_Row19"/>
+        <SupportVector vectorId="0.0_Row20"/>
+        <SupportVector vectorId="0.0_Row22"/>
+        <SupportVector vectorId="0.0_Row23"/>
+        <SupportVector vectorId="0.0_Row24"/>
+        <SupportVector vectorId="0.0_Row25"/>
+        <SupportVector vectorId="0.0_Row26"/>
+        <SupportVector vectorId="0.0_Row27"/>
+        <SupportVector vectorId="0.0_Row29"/>
+        <SupportVector vectorId="0.0_Row30"/>
+        <SupportVector vectorId="0.0_Row32"/>
+        <SupportVector vectorId="0.0_Row33"/>
+        <SupportVector vectorId="0.0_Row34"/>
+        <SupportVector vectorId="0.0_Row35"/>
+        <SupportVector vectorId="0.0_Row36"/>
+        <SupportVector vectorId="0.0_Row37"/>
+        <SupportVector vectorId="0.0_Row40"/>
+        <SupportVector vectorId="0.0_Row41"/>
+        <SupportVector vectorId="0.0_Row42"/>
+        <SupportVector vectorId="0.0_Row43"/>
+        <SupportVector vectorId="0.0_Row45"/>
+        <SupportVector vectorId="0.0_Row46"/>
+        <SupportVector vectorId="0.0_Row47"/>
+        <SupportVector vectorId="0.0_Row51"/>
+        <SupportVector vectorId="0.0_Row52"/>
+        <SupportVector vectorId="0.0_Row53"/>
+        <SupportVector vectorId="0.0_Row54"/>
+        <SupportVector vectorId="0.0_Row55"/>
+        <SupportVector vectorId="0.0_Row56"/>
+        <SupportVector vectorId="0.0_Row59"/>
+        <SupportVector vectorId="0.0_Row60"/>
+        <SupportVector vectorId="0.0_Row61"/>
+        <SupportVector vectorId="0.0_Row63"/>
+        <SupportVector vectorId="0.0_Row64"/>
+        <SupportVector vectorId="0.0_Row65"/>
+        <SupportVector vectorId="0.0_Row66"/>
+        <SupportVector vectorId="0.0_Row67"/>
+        <SupportVector vectorId="0.0_Row68"/>
+        <SupportVector vectorId="0.0_Row69"/>
+        <SupportVector vectorId="0.5_Row70"/>
+        <SupportVector vectorId="0.5_Row71"/>
+        <SupportVector vectorId="0.5_Row72"/>
+        <SupportVector vectorId="0.5_Row73"/>
+        <SupportVector vectorId="0.5_Row74"/>
+        <SupportVector vectorId="0.5_Row75"/>
+        <SupportVector vectorId="0.5_Row76"/>
+        <SupportVector vectorId="0.5_Row78"/>
+        <SupportVector vectorId="0.5_Row79"/>
+        <SupportVector vectorId="0.5_Row80"/>
+        <SupportVector vectorId="0.5_Row81"/>
+        <SupportVector vectorId="0.5_Row82"/>
+        <SupportVector vectorId="0.5_Row83"/>
+        <SupportVector vectorId="0.5_Row85"/>
+        <SupportVector vectorId="0.5_Row86"/>
+        <SupportVector vectorId="0.5_Row87"/>
+        <SupportVector vectorId="0.5_Row88"/>
+        <SupportVector vectorId="0.5_Row89"/>
+        <SupportVector vectorId="0.5_Row90"/>
+        <SupportVector vectorId="0.5_Row92"/>
+        <SupportVector vectorId="0.5_Row93"/>
+        <SupportVector vectorId="0.5_Row96"/>
+        <SupportVector vectorId="0.5_Row97"/>
+        <SupportVector vectorId="0.5_Row98"/>
+        <SupportVector vectorId="0.5_Row100"/>
+        <SupportVector vectorId="0.5_Row101"/>
+        <SupportVector vectorId="0.5_Row103"/>
+        <SupportVector vectorId="0.5_Row105"/>
+        <SupportVector vectorId="0.5_Row106"/>
+        <SupportVector vectorId="0.5_Row108"/>
+        <SupportVector vectorId="0.5_Row109"/>
+        <SupportVector vectorId="0.5_Row110"/>
+        <SupportVector vectorId="0.5_Row111"/>
+        <SupportVector vectorId="0.5_Row115"/>
+        <SupportVector vectorId="0.5_Row117"/>
+        <SupportVector vectorId="0.5_Row119"/>
+        <SupportVector vectorId="0.5_Row120"/>
+        <SupportVector vectorId="0.5_Row121"/>
+        <SupportVector vectorId="0.5_Row122"/>
+        <SupportVector vectorId="0.5_Row124"/>
+        <SupportVector vectorId="0.5_Row125"/>
+        <SupportVector vectorId="0.5_Row128"/>
+        <SupportVector vectorId="0.5_Row129"/>
+        <SupportVector vectorId="0.5_Row130"/>
+        <SupportVector vectorId="0.5_Row132"/>
+        <SupportVector vectorId="0.5_Row134"/>
+        <SupportVector vectorId="0.5_Row135"/>
+        <SupportVector vectorId="0.5_Row136"/>
+        <SupportVector vectorId="0.5_Row137"/>
+        <SupportVector vectorId="0.5_Row138"/>
+        <SupportVector vectorId="1.0_Row140"/>
+        <SupportVector vectorId="1.0_Row141"/>
+        <SupportVector vectorId="1.0_Row142"/>
+        <SupportVector vectorId="1.0_Row143"/>
+        <SupportVector vectorId="1.0_Row144"/>
+        <SupportVector vectorId="1.0_Row145"/>
+        <SupportVector vectorId="1.0_Row146"/>
+        <SupportVector vectorId="1.0_Row147"/>
+        <SupportVector vectorId="1.0_Row149"/>
+        <SupportVector vectorId="1.0_Row150"/>
+        <SupportVector vectorId="1.0_Row152"/>
+        <SupportVector vectorId="1.0_Row153"/>
+        <SupportVector vectorId="1.0_Row154"/>
+        <SupportVector vectorId="1.0_Row156"/>
+        <SupportVector vectorId="1.0_Row158"/>
+        <SupportVector vectorId="1.0_Row159"/>
+        <SupportVector vectorId="1.0_Row160"/>
+        <SupportVector vectorId="1.0_Row162"/>
+        <SupportVector vectorId="1.0_Row163"/>
+        <SupportVector vectorId="1.0_Row164"/>
+        <SupportVector vectorId="1.0_Row165"/>
+        <SupportVector vectorId="1.0_Row167"/>
+        <SupportVector vectorId="1.0_Row169"/>
+        <SupportVector vectorId="1.0_Row171"/>
+        <SupportVector vectorId="1.0_Row172"/>
+        <SupportVector vectorId="1.0_Row175"/>
+        <SupportVector vectorId="1.0_Row176"/>
+        <SupportVector vectorId="1.0_Row177"/>
+        <SupportVector vectorId="1.0_Row178"/>
+        <SupportVector vectorId="1.0_Row179"/>
+        <SupportVector vectorId="1.0_Row185"/>
+        <SupportVector vectorId="1.0_Row186"/>
+        <SupportVector vectorId="1.0_Row187"/>
+        <SupportVector vectorId="1.0_Row188"/>
+        <SupportVector vectorId="1.0_Row189"/>
+        <SupportVector vectorId="1.0_Row192"/>
+        <SupportVector vectorId="1.0_Row195"/>
+        <SupportVector vectorId="1.0_Row196"/>
+        <SupportVector vectorId="1.0_Row197"/>
+        <SupportVector vectorId="1.0_Row198"/>
+        <SupportVector vectorId="1.0_Row199"/>
+        <SupportVector vectorId="1.0_Row201"/>
+        <SupportVector vectorId="1.0_Row202"/>
+        <SupportVector vectorId="1.0_Row203"/>
+        <SupportVector vectorId="1.0_Row204"/>
+        <SupportVector vectorId="1.0_Row205"/>
+        <SupportVector vectorId="1.0_Row207"/>
+        <SupportVector vectorId="1.0_Row209"/>
+      </SupportVectors>
+      <Coefficients numberOfCoefficients="148" absoluteValue="0.33435449093930836">
+        <Coefficient value="-0.8602875583365726"/>
+        <Coefficient value="-0.3473883748362381"/>
+        <Coefficient value="-0.2634789229156152"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.8265666013462061"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.9944404811508943"/>
+        <Coefficient value="-0.579433481303594"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.8653757756751004"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.513219881668184"/>
+        <Coefficient value="-0.6056166639051725"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.9149442601155445"/>
+        <Coefficient value="-0.39807887069108855"/>
+        <Coefficient value="-0.9999999999999999"/>
+        <Coefficient value="-0.43335339309809706"/>
+        <Coefficient value="-0.9999999999999999"/>
+        <Coefficient value="-0.5084310161903111"/>
+        <Coefficient value="-0.1174022893558671"/>
+        <Coefficient value="-0.49572076471211624"/>
+        <Coefficient value="-0.9147196991119928"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.6980772581356707"/>
+        <Coefficient value="-0.21124071611607123"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.6547658306576297"/>
+        <Coefficient value="-0.5757209967515557"/>
+        <Coefficient value="-0.8303418756729665"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.7818763813741036"/>
+        <Coefficient value="-0.6514968864898963"/>
+        <Coefficient value="-0.9999999999999999"/>
+        <Coefficient value="-0.5122129140338562"/>
+        <Coefficient value="-0.5507315493610948"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.8602829407103334"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.27717746949819355"/>
+        <Coefficient value="-0.31271950066460175"/>
+        <Coefficient value="-0.5104740535583998"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="0.26221397051001855"/>
+        <Coefficient value="0.08856922160067765"/>
+        <Coefficient value="0.2625219589014014"/>
+        <Coefficient value="0.3945893868564651"/>
+        <Coefficient value="0.18181545839092134"/>
+        <Coefficient value="0.21581449354612656"/>
+        <Coefficient value="0.44468578466040076"/>
+        <Coefficient value="0.6110208613339878"/>
+        <Coefficient value="0.9042477012460053"/>
+        <Coefficient value="0.4123378778610366"/>
+        <Coefficient value="0.30937846547248465"/>
+        <Coefficient value="0.3933615298839024"/>
+        <Coefficient value="0.3316505831136744"/>
+        <Coefficient value="0.28263854893004103"/>
+        <Coefficient value="0.3291134707543527"/>
+        <Coefficient value="0.5311031065056021"/>
+        <Coefficient value="0.4526810000226027"/>
+        <Coefficient value="0.4240091775541771"/>
+        <Coefficient value="0.28344176102235913"/>
+        <Coefficient value="0.17598459051849685"/>
+        <Coefficient value="0.49006456471184107"/>
+        <Coefficient value="0.13252355267847576"/>
+        <Coefficient value="0.4774688684233788"/>
+        <Coefficient value="0.4950579581609512"/>
+        <Coefficient value="0.6666360196631917"/>
+        <Coefficient value="0.36759961776634215"/>
+        <Coefficient value="0.10510785879549983"/>
+        <Coefficient value="0.11314005858647533"/>
+        <Coefficient value="0.1608371120781467"/>
+        <Coefficient value="0.46532324484963294"/>
+        <Coefficient value="0.32280552017266095"/>
+        <Coefficient value="0.15317159759638246"/>
+        <Coefficient value="0.5226825259321978"/>
+        <Coefficient value="0.2243886567633869"/>
+        <Coefficient value="0.1105963977944304"/>
+        <Coefficient value="0.3106303522382786"/>
+        <Coefficient value="0.3706751788674751"/>
+        <Coefficient value="0.23253687389994615"/>
+        <Coefficient value="0.49887522407490903"/>
+        <Coefficient value="0.651627512565174"/>
+        <Coefficient value="0.4218582141157059"/>
+        <Coefficient value="0.29974084964254416"/>
+        <Coefficient value="0.6045148728836909"/>
+        <Coefficient value="0.42273423933881005"/>
+        <Coefficient value="0.6252755092528475"/>
+        <Coefficient value="0.5599586182045332"/>
+        <Coefficient value="0.7670718908246799"/>
+        <Coefficient value="0.2548568490533268"/>
+        <Coefficient value="0.3457122017335627"/>
+        <Coefficient value="0.5552600116709692"/>
+        <Coefficient value="0.5039203318185506"/>
+        <Coefficient value="0.5586689846023548"/>
+        <Coefficient value="0.41243262239574835"/>
+        <Coefficient value="0.20079796389883003"/>
+        <Coefficient value="0.019264868739497606"/>
+        <Coefficient value="0.40579213997016006"/>
+        <Coefficient value="0.5080834008426467"/>
+        <Coefficient value="0.9724867330237605"/>
+        <Coefficient value="0.3863383357184337"/>
+        <Coefficient value="0.26433228929497227"/>
+        <Coefficient value="0.3931236318880629"/>
+        <Coefficient value="0.34458703215691416"/>
+        <Coefficient value="0.2894633047944911"/>
+        <Coefficient value="0.42039367717680876"/>
+        <Coefficient value="0.48621112952390005"/>
+        <Coefficient value="0.14977906744510774"/>
+        <Coefficient value="0.3375211577265476"/>
+        <Coefficient value="0.265294661328145"/>
+        <Coefficient value="0.21001096724680837"/>
+        <Coefficient value="0.32667766190765823"/>
+        <Coefficient value="0.9181205711410985"/>
+        <Coefficient value="0.014067851487136643"/>
+        <Coefficient value="0.0646905314011117"/>
+        <Coefficient value="0.3799307496104883"/>
+        <Coefficient value="0.04816829390807578"/>
+        <Coefficient value="0.3231018117732751"/>
+        <Coefficient value="0.12037033304338103"/>
+        <Coefficient value="0.3824934770598765"/>
+        <Coefficient value="0.16637749550366787"/>
+        <Coefficient value="0.7015879246120041"/>
+        <Coefficient value="0.23845314550402233"/>
+        <Coefficient value="0.07537873440404577"/>
+        <Coefficient value="0.13328735698666944"/>
+        <Coefficient value="0.5022585680636488"/>
+        <Coefficient value="0.45065494877483026"/>
+        <Coefficient value="0.20238037484554336"/>
+        <Coefficient value="0.346453241012918"/>
+        <Coefficient value="0.24367044600051924"/>
+        <Coefficient value="0.871236292379033"/>
+        <Coefficient value="1.0"/>
+        <Coefficient value="1.0"/>
+        <Coefficient value="0.834443383871636"/>
+        <Coefficient value="0.3927431089661199"/>
+        <Coefficient value="0.4661257286223638"/>
+        <Coefficient value="0.5624724962730298"/>
+        <Coefficient value="0.5547478042908657"/>
+        <Coefficient value="0.46644084803623376"/>
+        <Coefficient value="0.13083002734179391"/>
+      </Coefficients>
+    </SupportVectorMachine>
+    <SupportVectorMachine targetCategory="0.5">
+      <SupportVectors numberOfAttributes="7" numberOfSupportVectors="148">
+        <SupportVector vectorId="0.0_Row3"/>
+        <SupportVector vectorId="0.0_Row4"/>
+        <SupportVector vectorId="0.0_Row5"/>
+        <SupportVector vectorId="0.0_Row8"/>
+        <SupportVector vectorId="0.0_Row9"/>
+        <SupportVector vectorId="0.0_Row10"/>
+        <SupportVector vectorId="0.0_Row12"/>
+        <SupportVector vectorId="0.0_Row14"/>
+        <SupportVector vectorId="0.0_Row15"/>
+        <SupportVector vectorId="0.0_Row17"/>
+        <SupportVector vectorId="0.0_Row18"/>
+        <SupportVector vectorId="0.0_Row19"/>
+        <SupportVector vectorId="0.0_Row20"/>
+        <SupportVector vectorId="0.0_Row22"/>
+        <SupportVector vectorId="0.0_Row23"/>
+        <SupportVector vectorId="0.0_Row24"/>
+        <SupportVector vectorId="0.0_Row25"/>
+        <SupportVector vectorId="0.0_Row26"/>
+        <SupportVector vectorId="0.0_Row27"/>
+        <SupportVector vectorId="0.0_Row29"/>
+        <SupportVector vectorId="0.0_Row30"/>
+        <SupportVector vectorId="0.0_Row32"/>
+        <SupportVector vectorId="0.0_Row33"/>
+        <SupportVector vectorId="0.0_Row34"/>
+        <SupportVector vectorId="0.0_Row35"/>
+        <SupportVector vectorId="0.0_Row36"/>
+        <SupportVector vectorId="0.0_Row37"/>
+        <SupportVector vectorId="0.0_Row40"/>
+        <SupportVector vectorId="0.0_Row41"/>
+        <SupportVector vectorId="0.0_Row42"/>
+        <SupportVector vectorId="0.0_Row43"/>
+        <SupportVector vectorId="0.0_Row45"/>
+        <SupportVector vectorId="0.0_Row46"/>
+        <SupportVector vectorId="0.0_Row47"/>
+        <SupportVector vectorId="0.0_Row51"/>
+        <SupportVector vectorId="0.0_Row52"/>
+        <SupportVector vectorId="0.0_Row53"/>
+        <SupportVector vectorId="0.0_Row54"/>
+        <SupportVector vectorId="0.0_Row55"/>
+        <SupportVector vectorId="0.0_Row56"/>
+        <SupportVector vectorId="0.0_Row59"/>
+        <SupportVector vectorId="0.0_Row60"/>
+        <SupportVector vectorId="0.0_Row61"/>
+        <SupportVector vectorId="0.0_Row63"/>
+        <SupportVector vectorId="0.0_Row64"/>
+        <SupportVector vectorId="0.0_Row65"/>
+        <SupportVector vectorId="0.0_Row66"/>
+        <SupportVector vectorId="0.0_Row67"/>
+        <SupportVector vectorId="0.0_Row68"/>
+        <SupportVector vectorId="0.0_Row69"/>
+        <SupportVector vectorId="0.5_Row70"/>
+        <SupportVector vectorId="0.5_Row71"/>
+        <SupportVector vectorId="0.5_Row72"/>
+        <SupportVector vectorId="0.5_Row73"/>
+        <SupportVector vectorId="0.5_Row74"/>
+        <SupportVector vectorId="0.5_Row75"/>
+        <SupportVector vectorId="0.5_Row76"/>
+        <SupportVector vectorId="0.5_Row78"/>
+        <SupportVector vectorId="0.5_Row79"/>
+        <SupportVector vectorId="0.5_Row80"/>
+        <SupportVector vectorId="0.5_Row81"/>
+        <SupportVector vectorId="0.5_Row82"/>
+        <SupportVector vectorId="0.5_Row83"/>
+        <SupportVector vectorId="0.5_Row85"/>
+        <SupportVector vectorId="0.5_Row86"/>
+        <SupportVector vectorId="0.5_Row87"/>
+        <SupportVector vectorId="0.5_Row88"/>
+        <SupportVector vectorId="0.5_Row89"/>
+        <SupportVector vectorId="0.5_Row90"/>
+        <SupportVector vectorId="0.5_Row92"/>
+        <SupportVector vectorId="0.5_Row93"/>
+        <SupportVector vectorId="0.5_Row96"/>
+        <SupportVector vectorId="0.5_Row97"/>
+        <SupportVector vectorId="0.5_Row98"/>
+        <SupportVector vectorId="0.5_Row100"/>
+        <SupportVector vectorId="0.5_Row101"/>
+        <SupportVector vectorId="0.5_Row103"/>
+        <SupportVector vectorId="0.5_Row105"/>
+        <SupportVector vectorId="0.5_Row106"/>
+        <SupportVector vectorId="0.5_Row108"/>
+        <SupportVector vectorId="0.5_Row109"/>
+        <SupportVector vectorId="0.5_Row110"/>
+        <SupportVector vectorId="0.5_Row111"/>
+        <SupportVector vectorId="0.5_Row115"/>
+        <SupportVector vectorId="0.5_Row117"/>
+        <SupportVector vectorId="0.5_Row119"/>
+        <SupportVector vectorId="0.5_Row120"/>
+        <SupportVector vectorId="0.5_Row121"/>
+        <SupportVector vectorId="0.5_Row122"/>
+        <SupportVector vectorId="0.5_Row124"/>
+        <SupportVector vectorId="0.5_Row125"/>
+        <SupportVector vectorId="0.5_Row128"/>
+        <SupportVector vectorId="0.5_Row129"/>
+        <SupportVector vectorId="0.5_Row130"/>
+        <SupportVector vectorId="0.5_Row132"/>
+        <SupportVector vectorId="0.5_Row134"/>
+        <SupportVector vectorId="0.5_Row135"/>
+        <SupportVector vectorId="0.5_Row136"/>
+        <SupportVector vectorId="0.5_Row137"/>
+        <SupportVector vectorId="0.5_Row138"/>
+        <SupportVector vectorId="1.0_Row140"/>
+        <SupportVector vectorId="1.0_Row141"/>
+        <SupportVector vectorId="1.0_Row142"/>
+        <SupportVector vectorId="1.0_Row143"/>
+        <SupportVector vectorId="1.0_Row145"/>
+        <SupportVector vectorId="1.0_Row146"/>
+        <SupportVector vectorId="1.0_Row149"/>
+        <SupportVector vectorId="1.0_Row150"/>
+        <SupportVector vectorId="1.0_Row152"/>
+        <SupportVector vectorId="1.0_Row153"/>
+        <SupportVector vectorId="1.0_Row154"/>
+        <SupportVector vectorId="1.0_Row156"/>
+        <SupportVector vectorId="1.0_Row158"/>
+        <SupportVector vectorId="1.0_Row159"/>
+        <SupportVector vectorId="1.0_Row160"/>
+        <SupportVector vectorId="1.0_Row162"/>
+        <SupportVector vectorId="1.0_Row163"/>
+        <SupportVector vectorId="1.0_Row164"/>
+        <SupportVector vectorId="1.0_Row165"/>
+        <SupportVector vectorId="1.0_Row167"/>
+        <SupportVector vectorId="1.0_Row169"/>
+        <SupportVector vectorId="1.0_Row171"/>
+        <SupportVector vectorId="1.0_Row172"/>
+        <SupportVector vectorId="1.0_Row175"/>
+        <SupportVector vectorId="1.0_Row176"/>
+        <SupportVector vectorId="1.0_Row177"/>
+        <SupportVector vectorId="1.0_Row178"/>
+        <SupportVector vectorId="1.0_Row179"/>
+        <SupportVector vectorId="1.0_Row185"/>
+        <SupportVector vectorId="1.0_Row186"/>
+        <SupportVector vectorId="1.0_Row187"/>
+        <SupportVector vectorId="1.0_Row188"/>
+        <SupportVector vectorId="1.0_Row189"/>
+        <SupportVector vectorId="1.0_Row191"/>
+        <SupportVector vectorId="1.0_Row192"/>
+        <SupportVector vectorId="1.0_Row194"/>
+        <SupportVector vectorId="1.0_Row195"/>
+        <SupportVector vectorId="1.0_Row196"/>
+        <SupportVector vectorId="1.0_Row197"/>
+        <SupportVector vectorId="1.0_Row199"/>
+        <SupportVector vectorId="1.0_Row200"/>
+        <SupportVector vectorId="1.0_Row201"/>
+        <SupportVector vectorId="1.0_Row202"/>
+        <SupportVector vectorId="1.0_Row203"/>
+        <SupportVector vectorId="1.0_Row204"/>
+        <SupportVector vectorId="1.0_Row205"/>
+        <SupportVector vectorId="1.0_Row207"/>
+        <SupportVector vectorId="1.0_Row209"/>
+      </SupportVectors>
+      <Coefficients numberOfCoefficients="148" absoluteValue="0.3139854229968447">
+        <Coefficient value="0.4548487240237313"/>
+        <Coefficient value="0.16590598176989846"/>
+        <Coefficient value="0.1343490870833491"/>
+        <Coefficient value="0.7811795759362475"/>
+        <Coefficient value="0.45277808054668484"/>
+        <Coefficient value="0.5514021121254293"/>
+        <Coefficient value="0.42377498516732653"/>
+        <Coefficient value="0.33470529657823483"/>
+        <Coefficient value="0.5583136343986619"/>
+        <Coefficient value="0.47488386677570965"/>
+        <Coefficient value="0.6566291497028591"/>
+        <Coefficient value="0.12048580350588975"/>
+        <Coefficient value="0.26121025682752985"/>
+        <Coefficient value="0.30773074185739074"/>
+        <Coefficient value="0.428612003192283"/>
+        <Coefficient value="0.522737122218409"/>
+        <Coefficient value="0.46433705976973905"/>
+        <Coefficient value="0.20280608504306794"/>
+        <Coefficient value="0.38386118714961315"/>
+        <Coefficient value="0.24471612519122724"/>
+        <Coefficient value="0.5301932649615206"/>
+        <Coefficient value="0.2515846251387672"/>
+        <Coefficient value="0.0569582599854928"/>
+        <Coefficient value="0.21774159252464426"/>
+        <Coefficient value="0.5062378265052438"/>
+        <Coefficient value="0.7807788879610974"/>
+        <Coefficient value="0.7546839576859353"/>
+        <Coefficient value="0.3033837787135248"/>
+        <Coefficient value="0.13863929951396436"/>
+        <Coefficient value="0.23990423938840266"/>
+        <Coefficient value="0.9999999999999999"/>
+        <Coefficient value="0.334161656759735"/>
+        <Coefficient value="0.2946884496275368"/>
+        <Coefficient value="0.5288124586128011"/>
+        <Coefficient value="0.6646944383133839"/>
+        <Coefficient value="0.40521163828433726"/>
+        <Coefficient value="0.31303731936864604"/>
+        <Coefficient value="0.5307632945373569"/>
+        <Coefficient value="0.30698187991418835"/>
+        <Coefficient value="0.26397997061204787"/>
+        <Coefficient value="0.6777582772609195"/>
+        <Coefficient value="0.48438366429487756"/>
+        <Coefficient value="0.5522464920847711"/>
+        <Coefficient value="0.21672266545015534"/>
+        <Coefficient value="0.4248857904655282"/>
+        <Coefficient value="0.40082890720746067"/>
+        <Coefficient value="0.1439456426162274"/>
+        <Coefficient value="0.1573678960663631"/>
+        <Coefficient value="0.2565459486185093"/>
+        <Coefficient value="0.3650103173703464"/>
+        <Coefficient value="-0.5253287566596889"/>
+        <Coefficient value="-0.16906510311078873"/>
+        <Coefficient value="-0.5536920083462856"/>
+        <Coefficient value="-0.7805599379818918"/>
+        <Coefficient value="-0.36079965768643596"/>
+        <Coefficient value="-0.43537096684125975"/>
+        <Coefficient value="-0.8618244506798648"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.837909463790488"/>
+        <Coefficient value="-0.6148024472435502"/>
+        <Coefficient value="-0.7812536514728212"/>
+        <Coefficient value="-0.654919281560138"/>
+        <Coefficient value="-0.5560517845049532"/>
+        <Coefficient value="-0.6485727598652504"/>
+        <Coefficient value="-0.9999999999999999"/>
+        <Coefficient value="-0.8947317384214157"/>
+        <Coefficient value="-0.8367864347525642"/>
+        <Coefficient value="-0.558490949787915"/>
+        <Coefficient value="-0.35001896186894493"/>
+        <Coefficient value="-0.9715587579320843"/>
+        <Coefficient value="-0.2705761305013228"/>
+        <Coefficient value="-0.943028863844618"/>
+        <Coefficient value="-0.9749282698899143"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.7706172205434813"/>
+        <Coefficient value="-0.22938927310273705"/>
+        <Coefficient value="-0.22337326468822716"/>
+        <Coefficient value="-0.32104342722027807"/>
+        <Coefficient value="-0.9230194610423677"/>
+        <Coefficient value="-0.6264292411277724"/>
+        <Coefficient value="-0.30818574562806245"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.43995967365348654"/>
+        <Coefficient value="-0.21318859501609028"/>
+        <Coefficient value="-0.6099681948802785"/>
+        <Coefficient value="-0.7290922300397884"/>
+        <Coefficient value="-0.48218075239971797"/>
+        <Coefficient value="-0.9384735392049901"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.832846386837427"/>
+        <Coefficient value="-0.5914993594086166"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.8170084969297136"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.9485490766446342"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.4544994803556812"/>
+        <Coefficient value="-0.7993280678525045"/>
+        <Coefficient value="-0.8423074158589855"/>
+        <Coefficient value="0.494917593733685"/>
+        <Coefficient value="0.5820777925849034"/>
+        <Coefficient value="0.392600366820157"/>
+        <Coefficient value="0.2665759948599274"/>
+        <Coefficient value="0.41508138938785155"/>
+        <Coefficient value="0.5309314945656148"/>
+        <Coefficient value="0.3985335505503461"/>
+        <Coefficient value="0.30513079985461317"/>
+        <Coefficient value="0.3713634932536915"/>
+        <Coefficient value="0.35115040674605263"/>
+        <Coefficient value="0.2874607981434801"/>
+        <Coefficient value="0.3643886067698433"/>
+        <Coefficient value="0.4980799674668859"/>
+        <Coefficient value="0.1586608093903516"/>
+        <Coefficient value="0.5403588213746044"/>
+        <Coefficient value="0.26204503068612117"/>
+        <Coefficient value="0.08038992656025314"/>
+        <Coefficient value="0.3327637988939461"/>
+        <Coefficient value="0.3807542246096727"/>
+        <Coefficient value="0.12415037738171085"/>
+        <Coefficient value="0.06674043075288918"/>
+        <Coefficient value="0.3890904069422413"/>
+        <Coefficient value="0.06575725438269736"/>
+        <Coefficient value="0.3544504981761914"/>
+        <Coefficient value="0.12656829768925842"/>
+        <Coefficient value="0.39774685421828004"/>
+        <Coefficient value="0.16495033090546582"/>
+        <Coefficient value="0.5509245442256703"/>
+        <Coefficient value="0.2477625446471258"/>
+        <Coefficient value="0.09044257518603639"/>
+        <Coefficient value="0.1265272604024156"/>
+        <Coefficient value="0.5198263893219776"/>
+        <Coefficient value="0.4949300571283132"/>
+        <Coefficient value="0.033872482914159986"/>
+        <Coefficient value="0.41608704263419966"/>
+        <Coefficient value="0.002737227514384646"/>
+        <Coefficient value="0.3605855072003355"/>
+        <Coefficient value="0.2545213947730508"/>
+        <Coefficient value="0.36756577319127604"/>
+        <Coefficient value="0.15643201030281362"/>
+        <Coefficient value="0.13030812358117855"/>
+        <Coefficient value="0.3214152012202156"/>
+        <Coefficient value="0.2459795125378674"/>
+        <Coefficient value="0.48064652566103766"/>
+        <Coefficient value="0.25113366735017006"/>
+        <Coefficient value="0.2582191577794681"/>
+        <Coefficient value="0.4810667771268814"/>
+        <Coefficient value="0.16012686907065585"/>
+      </Coefficients>
+    </SupportVectorMachine>
+    <SupportVectorMachine targetCategory="1.0">
+      <SupportVectors numberOfAttributes="7" numberOfSupportVectors="150">
+        <SupportVector vectorId="0.0_Row3"/>
+        <SupportVector vectorId="0.0_Row4"/>
+        <SupportVector vectorId="0.0_Row5"/>
+        <SupportVector vectorId="0.0_Row8"/>
+        <SupportVector vectorId="0.0_Row9"/>
+        <SupportVector vectorId="0.0_Row10"/>
+        <SupportVector vectorId="0.0_Row12"/>
+        <SupportVector vectorId="0.0_Row14"/>
+        <SupportVector vectorId="0.0_Row15"/>
+        <SupportVector vectorId="0.0_Row17"/>
+        <SupportVector vectorId="0.0_Row18"/>
+        <SupportVector vectorId="0.0_Row19"/>
+        <SupportVector vectorId="0.0_Row20"/>
+        <SupportVector vectorId="0.0_Row22"/>
+        <SupportVector vectorId="0.0_Row23"/>
+        <SupportVector vectorId="0.0_Row24"/>
+        <SupportVector vectorId="0.0_Row25"/>
+        <SupportVector vectorId="0.0_Row26"/>
+        <SupportVector vectorId="0.0_Row27"/>
+        <SupportVector vectorId="0.0_Row29"/>
+        <SupportVector vectorId="0.0_Row30"/>
+        <SupportVector vectorId="0.0_Row32"/>
+        <SupportVector vectorId="0.0_Row33"/>
+        <SupportVector vectorId="0.0_Row34"/>
+        <SupportVector vectorId="0.0_Row35"/>
+        <SupportVector vectorId="0.0_Row36"/>
+        <SupportVector vectorId="0.0_Row37"/>
+        <SupportVector vectorId="0.0_Row40"/>
+        <SupportVector vectorId="0.0_Row41"/>
+        <SupportVector vectorId="0.0_Row42"/>
+        <SupportVector vectorId="0.0_Row43"/>
+        <SupportVector vectorId="0.0_Row45"/>
+        <SupportVector vectorId="0.0_Row46"/>
+        <SupportVector vectorId="0.0_Row47"/>
+        <SupportVector vectorId="0.0_Row51"/>
+        <SupportVector vectorId="0.0_Row52"/>
+        <SupportVector vectorId="0.0_Row53"/>
+        <SupportVector vectorId="0.0_Row54"/>
+        <SupportVector vectorId="0.0_Row55"/>
+        <SupportVector vectorId="0.0_Row56"/>
+        <SupportVector vectorId="0.0_Row58"/>
+        <SupportVector vectorId="0.0_Row59"/>
+        <SupportVector vectorId="0.0_Row60"/>
+        <SupportVector vectorId="0.0_Row61"/>
+        <SupportVector vectorId="0.0_Row63"/>
+        <SupportVector vectorId="0.0_Row64"/>
+        <SupportVector vectorId="0.0_Row65"/>
+        <SupportVector vectorId="0.0_Row66"/>
+        <SupportVector vectorId="0.0_Row67"/>
+        <SupportVector vectorId="0.0_Row68"/>
+        <SupportVector vectorId="0.0_Row69"/>
+        <SupportVector vectorId="0.5_Row70"/>
+        <SupportVector vectorId="0.5_Row71"/>
+        <SupportVector vectorId="0.5_Row72"/>
+        <SupportVector vectorId="0.5_Row73"/>
+        <SupportVector vectorId="0.5_Row74"/>
+        <SupportVector vectorId="0.5_Row75"/>
+        <SupportVector vectorId="0.5_Row76"/>
+        <SupportVector vectorId="0.5_Row78"/>
+        <SupportVector vectorId="0.5_Row79"/>
+        <SupportVector vectorId="0.5_Row80"/>
+        <SupportVector vectorId="0.5_Row81"/>
+        <SupportVector vectorId="0.5_Row82"/>
+        <SupportVector vectorId="0.5_Row83"/>
+        <SupportVector vectorId="0.5_Row85"/>
+        <SupportVector vectorId="0.5_Row86"/>
+        <SupportVector vectorId="0.5_Row87"/>
+        <SupportVector vectorId="0.5_Row88"/>
+        <SupportVector vectorId="0.5_Row89"/>
+        <SupportVector vectorId="0.5_Row90"/>
+        <SupportVector vectorId="0.5_Row92"/>
+        <SupportVector vectorId="0.5_Row93"/>
+        <SupportVector vectorId="0.5_Row96"/>
+        <SupportVector vectorId="0.5_Row97"/>
+        <SupportVector vectorId="0.5_Row98"/>
+        <SupportVector vectorId="0.5_Row100"/>
+        <SupportVector vectorId="0.5_Row101"/>
+        <SupportVector vectorId="0.5_Row103"/>
+        <SupportVector vectorId="0.5_Row105"/>
+        <SupportVector vectorId="0.5_Row106"/>
+        <SupportVector vectorId="0.5_Row108"/>
+        <SupportVector vectorId="0.5_Row109"/>
+        <SupportVector vectorId="0.5_Row110"/>
+        <SupportVector vectorId="0.5_Row111"/>
+        <SupportVector vectorId="0.5_Row115"/>
+        <SupportVector vectorId="0.5_Row117"/>
+        <SupportVector vectorId="0.5_Row119"/>
+        <SupportVector vectorId="0.5_Row120"/>
+        <SupportVector vectorId="0.5_Row121"/>
+        <SupportVector vectorId="0.5_Row122"/>
+        <SupportVector vectorId="0.5_Row124"/>
+        <SupportVector vectorId="0.5_Row125"/>
+        <SupportVector vectorId="0.5_Row128"/>
+        <SupportVector vectorId="0.5_Row129"/>
+        <SupportVector vectorId="0.5_Row130"/>
+        <SupportVector vectorId="0.5_Row132"/>
+        <SupportVector vectorId="0.5_Row134"/>
+        <SupportVector vectorId="0.5_Row135"/>
+        <SupportVector vectorId="0.5_Row136"/>
+        <SupportVector vectorId="0.5_Row137"/>
+        <SupportVector vectorId="0.5_Row138"/>
+        <SupportVector vectorId="1.0_Row140"/>
+        <SupportVector vectorId="1.0_Row141"/>
+        <SupportVector vectorId="1.0_Row142"/>
+        <SupportVector vectorId="1.0_Row143"/>
+        <SupportVector vectorId="1.0_Row144"/>
+        <SupportVector vectorId="1.0_Row145"/>
+        <SupportVector vectorId="1.0_Row146"/>
+        <SupportVector vectorId="1.0_Row147"/>
+        <SupportVector vectorId="1.0_Row149"/>
+        <SupportVector vectorId="1.0_Row150"/>
+        <SupportVector vectorId="1.0_Row152"/>
+        <SupportVector vectorId="1.0_Row153"/>
+        <SupportVector vectorId="1.0_Row154"/>
+        <SupportVector vectorId="1.0_Row156"/>
+        <SupportVector vectorId="1.0_Row158"/>
+        <SupportVector vectorId="1.0_Row159"/>
+        <SupportVector vectorId="1.0_Row160"/>
+        <SupportVector vectorId="1.0_Row162"/>
+        <SupportVector vectorId="1.0_Row163"/>
+        <SupportVector vectorId="1.0_Row164"/>
+        <SupportVector vectorId="1.0_Row165"/>
+        <SupportVector vectorId="1.0_Row167"/>
+        <SupportVector vectorId="1.0_Row169"/>
+        <SupportVector vectorId="1.0_Row171"/>
+        <SupportVector vectorId="1.0_Row172"/>
+        <SupportVector vectorId="1.0_Row175"/>
+        <SupportVector vectorId="1.0_Row176"/>
+        <SupportVector vectorId="1.0_Row177"/>
+        <SupportVector vectorId="1.0_Row178"/>
+        <SupportVector vectorId="1.0_Row179"/>
+        <SupportVector vectorId="1.0_Row185"/>
+        <SupportVector vectorId="1.0_Row186"/>
+        <SupportVector vectorId="1.0_Row187"/>
+        <SupportVector vectorId="1.0_Row188"/>
+        <SupportVector vectorId="1.0_Row189"/>
+        <SupportVector vectorId="1.0_Row192"/>
+        <SupportVector vectorId="1.0_Row195"/>
+        <SupportVector vectorId="1.0_Row196"/>
+        <SupportVector vectorId="1.0_Row197"/>
+        <SupportVector vectorId="1.0_Row198"/>
+        <SupportVector vectorId="1.0_Row199"/>
+        <SupportVector vectorId="1.0_Row200"/>
+        <SupportVector vectorId="1.0_Row201"/>
+        <SupportVector vectorId="1.0_Row202"/>
+        <SupportVector vectorId="1.0_Row203"/>
+        <SupportVector vectorId="1.0_Row204"/>
+        <SupportVector vectorId="1.0_Row205"/>
+        <SupportVector vectorId="1.0_Row207"/>
+        <SupportVector vectorId="1.0_Row209"/>
+      </SupportVectors>
+      <Coefficients numberOfCoefficients="150" absoluteValue="0.4315912512126619">
+        <Coefficient value="0.28286175768849275"/>
+        <Coefficient value="0.16475073671245236"/>
+        <Coefficient value="0.13029123721648056"/>
+        <Coefficient value="0.47831610186854956"/>
+        <Coefficient value="0.23417513846634297"/>
+        <Coefficient value="0.431339396162271"/>
+        <Coefficient value="0.4737654019594193"/>
+        <Coefficient value="0.2203768446308346"/>
+        <Coefficient value="0.4485948623569098"/>
+        <Coefficient value="0.3319730056067508"/>
+        <Coefficient value="0.5460936826327656"/>
+        <Coefficient value="1.0"/>
+        <Coefficient value="0.25073522207063303"/>
+        <Coefficient value="0.26210760942814537"/>
+        <Coefficient value="0.7736599853823285"/>
+        <Coefficient value="0.4368348946491275"/>
+        <Coefficient value="0.4078107640825128"/>
+        <Coefficient value="0.10356110450984163"/>
+        <Coefficient value="0.5408987270724801"/>
+        <Coefficient value="0.03642795163302147"/>
+        <Coefficient value="0.4771796577056622"/>
+        <Coefficient value="0.22780487084344037"/>
+        <Coefficient value="0.057533428963130025"/>
+        <Coefficient value="0.2345380860396132"/>
+        <Coefficient value="0.32942512389968126"/>
+        <Coefficient value="0.3623218332705844"/>
+        <Coefficient value="0.49278608017592224"/>
+        <Coefficient value="0.3272522446906403"/>
+        <Coefficient value="0.06773992093877794"/>
+        <Coefficient value="1.0"/>
+        <Coefficient value="0.3000999278694526"/>
+        <Coefficient value="0.27704285548250174"/>
+        <Coefficient value="0.2359068800928993"/>
+        <Coefficient value="0.22276865151227307"/>
+        <Coefficient value="0.5504768602777689"/>
+        <Coefficient value="0.322614502850629"/>
+        <Coefficient value="0.29232303948094646"/>
+        <Coefficient value="0.44397379994641867"/>
+        <Coefficient value="0.1678313953577493"/>
+        <Coefficient value="0.2605881310323173"/>
+        <Coefficient value="0.022360107776975325"/>
+        <Coefficient value="0.5618176519529454"/>
+        <Coefficient value="0.6477950811932853"/>
+        <Coefficient value="0.50987081189308"/>
+        <Coefficient value="0.9883317712473417"/>
+        <Coefficient value="0.2960422211544725"/>
+        <Coefficient value="0.9189875835444716"/>
+        <Coefficient value="0.11030510084283285"/>
+        <Coefficient value="0.13142274164939316"/>
+        <Coefficient value="0.22621590063806965"/>
+        <Coefficient value="1.0"/>
+        <Coefficient value="0.23519824427981767"/>
+        <Coefficient value="0.08260255465876207"/>
+        <Coefficient value="0.25656737842002963"/>
+        <Coefficient value="0.3372984768461869"/>
+        <Coefficient value="0.11570710160631545"/>
+        <Coefficient value="0.18871706285370493"/>
+        <Coefficient value="0.36253771547158675"/>
+        <Coefficient value="0.5205167347495212"/>
+        <Coefficient value="0.30254833129104247"/>
+        <Coefficient value="0.3765723787243809"/>
+        <Coefficient value="0.2630639252183826"/>
+        <Coefficient value="0.33648171242886493"/>
+        <Coefficient value="0.28160272337985987"/>
+        <Coefficient value="0.23770069049795928"/>
+        <Coefficient value="0.2837659483857648"/>
+        <Coefficient value="0.45402909686709125"/>
+        <Coefficient value="0.38642269753626574"/>
+        <Coefficient value="0.36287766652771525"/>
+        <Coefficient value="0.24125658337867043"/>
+        <Coefficient value="0.1527180056710932"/>
+        <Coefficient value="0.41902629493630383"/>
+        <Coefficient value="0.11472347404320528"/>
+        <Coefficient value="0.406957480583835"/>
+        <Coefficient value="0.41947066286319445"/>
+        <Coefficient value="0.3414520191830105"/>
+        <Coefficient value="0.3125633569527135"/>
+        <Coefficient value="0.09005061804578725"/>
+        <Coefficient value="0.09839868031791534"/>
+        <Coefficient value="0.1400517937666534"/>
+        <Coefficient value="0.3970126819311719"/>
+        <Coefficient value="0.2633187649974203"/>
+        <Coefficient value="0.13956494903279898"/>
+        <Coefficient value="0.44444179955708984"/>
+        <Coefficient value="0.19240254293368025"/>
+        <Coefficient value="0.0917325301263067"/>
+        <Coefficient value="0.2647109371583112"/>
+        <Coefficient value="0.3150096591556738"/>
+        <Coefficient value="0.22253625316005313"/>
+        <Coefficient value="0.37091315929460017"/>
+        <Coefficient value="0.49057750470924316"/>
+        <Coefficient value="0.3608820812455207"/>
+        <Coefficient value="0.2571930365671546"/>
+        <Coefficient value="0.5186488841709644"/>
+        <Coefficient value="0.3487733845228217"/>
+        <Coefficient value="0.3545413877405524"/>
+        <Coefficient value="0.25931246291693255"/>
+        <Coefficient value="0.4379709253999506"/>
+        <Coefficient value="0.15717689247116023"/>
+        <Coefficient value="0.4079395451696614"/>
+        <Coefficient value="0.22757391545657935"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.9999999999999999"/>
+        <Coefficient value="-0.9155654370252351"/>
+        <Coefficient value="-0.49888702454074263"/>
+        <Coefficient value="-7.647544299699677E-4"/>
+        <Coefficient value="-0.8682095199456913"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.9999999999999999"/>
+        <Coefficient value="-0.8329391339750478"/>
+        <Coefficient value="-0.5914850517752474"/>
+        <Coefficient value="-0.8063191470001283"/>
+        <Coefficient value="-0.7502830575967468"/>
+        <Coefficient value="-0.5959519379121228"/>
+        <Coefficient value="-0.8614310891717005"/>
+        <Coefficient value="-0.9999999999999999"/>
+        <Coefficient value="-0.32366133598174923"/>
+        <Coefficient value="-0.9376857816443033"/>
+        <Coefficient value="-0.5745713205312616"/>
+        <Coefficient value="-0.4047208526526992"/>
+        <Coefficient value="-0.719015051726261"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.2599961896341981"/>
+        <Coefficient value="-0.16636347339341231"/>
+        <Coefficient value="-0.8306310569569318"/>
+        <Coefficient value="-0.13410935314594297"/>
+        <Coefficient value="-0.7237841024870587"/>
+        <Coefficient value="-0.26345653848850703"/>
+        <Coefficient value="-0.833425611589537"/>
+        <Coefficient value="-0.3395327900806179"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.5321248454160816"/>
+        <Coefficient value="-0.19437462678257683"/>
+        <Coefficient value="-0.25341720751462954"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.7016207159128407"/>
+        <Coefficient value="-0.8342252436284117"/>
+        <Coefficient value="-0.5696273028254735"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.0717938000596355"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.6848653968963263"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.9156368018014018"/>
+        <Coefficient value="-0.9243352415590254"/>
+        <Coefficient value="-1.0"/>
+        <Coefficient value="-0.3462325995744008"/>
+      </Coefficients>
+    </SupportVectorMachine>
+  </SupportVectorMachineModel>
+</PMML>
